@@ -1,0 +1,8 @@
+title: "작품 아카이브"
+description: "캐릭터와 사건이 살아있는 이야기"
+theme: minima
+url: "https://USERNAME.github.io"
+baseurl: "/레포이름"
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
